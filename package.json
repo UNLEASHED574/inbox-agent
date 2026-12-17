@@ -1,0 +1,36 @@
+{
+  "name": "inbox-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx --env-file=.env src/cli.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "chroma": "docker compose up -d",
+    "ingest": "tsx --env-file=.env src/rag/ingest.ts",
+    "eval": "tsx evals/run.ts",
+    "mcp:auth": "tsx --env-file=.env src/mcp/auth.ts",
+    "seed:gmail": "tsx --env-file=.env scripts/seed/gmail.ts",
+    "seed:calendar": "tsx --env-file=.env scripts/seed/calendar.ts",
+    "seed:verify": "tsx --env-file=.env scripts/seed/verify.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.21.0",
+    "@clack/prompts": "1.9.0",
+    "@cocal/google-calendar-mcp": "2.7.0",
+    "@klodr/gmail-mcp": "1.4.2",
+    "@modelcontextprotocol/sdk": "1.31.0",
+    "chromadb": "^3.5.0",
+    "zod": "^4.6.4"
+  },
+  "devDependencies": {
+    "@types/node": "^26.5.1",
+    "google-auth-library": "11.1.0",
+    "googleapis": "181.0.0",
+    "prettier": "^3.9.6",
+    "tsx": "^4.23.13",
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.0"
+  }
+}

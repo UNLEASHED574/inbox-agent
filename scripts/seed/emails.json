@@ -1,0 +1,302 @@
+[
+  {
+    "threadKey": "sarah-review-pagination",
+    "from": "sarah.chen@lantern.example",
+    "fromName": "Sarah Chen",
+    "to": "$SELF",
+    "subject": "Design review: pagination changes",
+    "date": "2026-08-10T09:15:00-05:00",
+    "body": "Hi — can you take a look at the cursor pagination proposal before Thursday? Mainly want your eyes on the max page size and whether 200 is too generous for the list endpoints.",
+    "unread": false
+  },
+  {
+    "threadKey": "sarah-review-pagination",
+    "from": "sarah.chen@lantern.example",
+    "fromName": "Sarah Chen",
+    "to": "$SELF",
+    "subject": "Re: Design review: pagination changes",
+    "date": "2026-08-12T11:40:00-05:00",
+    "body": "Reviewed — this looks good. One note: let's make sure the docs call out that limit is capped at 200, not just documented as a default. Approving otherwise.",
+    "unread": false
+  },
+  {
+    "threadKey": "sarah-review-auth",
+    "from": "sarah.chen@lantern.example",
+    "fromName": "Sarah Chen",
+    "to": "$SELF",
+    "subject": "Auth review follow-up: key rotation",
+    "date": "2026-08-21T14:05:00-05:00",
+    "body": "Following up on the Aug 4 security review findings. Can you confirm the rotation plan for the static keys before we lock the OAuth2 migration doc? Want to make sure the dual-accept window lines up.",
+    "unread": false
+  },
+  {
+    "threadKey": "sarah-review-auth",
+    "from": "sarah.chen@lantern.example",
+    "fromName": "Sarah Chen",
+    "to": "$SELF",
+    "subject": "Re: Auth review follow-up: key rotation",
+    "date": "2026-08-23T16:30:00-05:00",
+    "body": "Gentle nudge on this — would like to close it out by EOD Friday if possible.",
+    "unread": false
+  },
+  {
+    "threadKey": "sarah-review-spec",
+    "from": "sarah.chen@lantern.example",
+    "fromName": "Sarah Chen",
+    "to": "$SELF",
+    "subject": "Can we schedule the v2 spec review?",
+    "date": "2026-09-18T10:00:00-05:00",
+    "body": "Want to get the full v2 spec in front of the team before the migration plan finalizes. Do you have time the week of the 22nd?",
+    "unread": false
+  },
+  {
+    "threadKey": "sarah-review-spec",
+    "from": "sarah.chen@lantern.example",
+    "fromName": "Sarah Chen",
+    "to": "$SELF",
+    "subject": "Re: Can we schedule the v2 spec review?",
+    "date": "2026-09-24T13:20:00-05:00",
+    "body": "Thursday 2pm works on my end — I'll send an invite. Bring the idempotency-key section, I have a couple of questions.",
+    "unread": true
+  },
+  {
+    "threadKey": "dev-ga-date",
+    "from": "dev.patel@lantern.example",
+    "fromName": "Dev Patel",
+    "to": "$SELF",
+    "subject": "GA date update",
+    "date": "2026-09-08T08:45:00-05:00",
+    "body": "Migration plan meeting notes are out — dual-run for 6 months, cutover tracked at 10/50/100%. Let's keep an eye on whether that timeline holds against GA.",
+    "unread": false
+  },
+  {
+    "threadKey": "dev-ga-date",
+    "from": "dev.patel@lantern.example",
+    "fromName": "Dev Patel",
+    "to": "$SELF",
+    "subject": "Re: GA date update",
+    "date": "2026-09-24T17:10:00-05:00",
+    "body": "Heads up: I'm moving GA from Dec 1 to Jan 15. SDK trims to TS-only at GA, Python ships same month but non-blocking. Will formalize this week.",
+    "unread": true
+  },
+  {
+    "threadKey": "dev-timeline-checkin",
+    "from": "dev.patel@lantern.example",
+    "fromName": "Dev Patel",
+    "to": "$SELF",
+    "subject": "Timeline check-in",
+    "date": "2026-09-15T09:00:00-05:00",
+    "body": "Quick check-in — anything blocking on your end before next week's status update?",
+    "unread": false
+  },
+  {
+    "threadKey": "dev-timeline-checkin",
+    "from": "dev.patel@lantern.example",
+    "fromName": "Dev Patel",
+    "to": "$SELF",
+    "subject": "Re: Timeline check-in",
+    "date": "2026-09-22T09:30:00-05:00",
+    "body": "Posted the GA readiness snapshot — shipped vs. open work. No new decisions, just a status marker for the record.",
+    "unread": true
+  },
+  {
+    "threadKey": "maya-pagination-pr",
+    "from": "maya.okonkwo@lantern.example",
+    "fromName": "Maya Okonkwo",
+    "to": "$SELF",
+    "subject": "Cursor pagination PR ready for review",
+    "date": "2026-08-13T15:20:00-05:00",
+    "body": "Implemented the cursor/limit pagination per the design doc. PR is up — mind taking a look when you get a chance?",
+    "unread": false
+  },
+  {
+    "threadKey": "maya-pagination-pr",
+    "from": "maya.okonkwo@lantern.example",
+    "fromName": "Maya Okonkwo",
+    "to": "$SELF",
+    "subject": "Re: Cursor pagination PR ready for review",
+    "date": "2026-08-14T10:05:00-05:00",
+    "body": "Merged, thanks for the quick turnaround.",
+    "unread": false
+  },
+  {
+    "threadKey": "noise-ci-summary",
+    "from": "noreply@devtools.example",
+    "fromName": "DevTools CI",
+    "to": "$SELF",
+    "subject": "Your weekly CI summary",
+    "date": "2026-09-20T06:00:00-05:00",
+    "body": "42 builds passed, 3 failed this week. View the full report in your dashboard.",
+    "unread": false
+  },
+  {
+    "threadKey": "noise-maintenance",
+    "from": "updates@cloudhost.example",
+    "fromName": "CloudHost Updates",
+    "to": "$SELF",
+    "subject": "Scheduled maintenance this weekend",
+    "date": "2026-09-19T12:00:00-05:00",
+    "body": "We'll be performing scheduled maintenance on database infrastructure Saturday 11pm-2am. No action needed.",
+    "unread": false
+  },
+  {
+    "threadKey": "noise-slack-digest",
+    "from": "digest@teamchat.example",
+    "fromName": "TeamChat Digest",
+    "to": "$SELF",
+    "subject": "Your Slack digest: 12 unread mentions",
+    "date": "2026-09-23T07:00:00-05:00",
+    "body": "You have 12 unread mentions across #atlas-eng, #general, and 3 other channels.",
+    "unread": true
+  },
+  {
+    "threadKey": "noise-invoice",
+    "from": "billing@cloudhost.example",
+    "fromName": "CloudHost Billing",
+    "to": "$SELF",
+    "subject": "Your September invoice is ready",
+    "date": "2026-09-05T09:00:00-05:00",
+    "body": "Your invoice for September is now available. Amount due: $842.17.",
+    "unread": false
+  },
+  {
+    "threadKey": "noise-github-prs",
+    "from": "noreply@github.example",
+    "fromName": "GitHub",
+    "to": "$SELF",
+    "subject": "5 new pull requests opened in lantern/api",
+    "date": "2026-09-25T08:15:00-05:00",
+    "body": "5 new pull requests were opened in lantern/api since your last visit.",
+    "unread": true
+  },
+  {
+    "threadKey": "noise-techweekly",
+    "from": "news@techweekly.example",
+    "fromName": "Tech Weekly",
+    "to": "$SELF",
+    "subject": "This week in API design",
+    "date": "2026-09-14T06:30:00-05:00",
+    "body": "This week: cursor vs offset pagination revisited, the case for problem+json, and more.",
+    "unread": false
+  },
+  {
+    "threadKey": "noise-statuspage",
+    "from": "noreply@statuspage.example",
+    "fromName": "Lantern Status",
+    "to": "$SELF",
+    "subject": "lantern-api: all systems operational",
+    "date": "2026-09-12T00:00:00-05:00",
+    "body": "All systems are currently operational. No incidents reported in the last 30 days.",
+    "unread": false
+  },
+  {
+    "threadKey": "noise-signin-alert",
+    "from": "security@cloudhost.example",
+    "fromName": "CloudHost Security",
+    "to": "$SELF",
+    "subject": "New sign-in from Chrome on macOS",
+    "date": "2026-09-26T19:45:00-05:00",
+    "body": "We noticed a new sign-in to your account from Chrome on macOS. If this was you, no action is needed.",
+    "unread": true
+  },
+  {
+    "threadKey": "noise-event-reminder",
+    "from": "noreply@calendarapp.example",
+    "fromName": "Calendar",
+    "to": "$SELF",
+    "subject": "Event reminder: Atlas sync tomorrow 10am",
+    "date": "2026-09-21T17:00:00-05:00",
+    "body": "Reminder: Atlas sync is scheduled for tomorrow at 10:00 AM.",
+    "unread": false
+  },
+  {
+    "threadKey": "noise-ci-features",
+    "from": "team@devtools.example",
+    "fromName": "DevTools Team",
+    "to": "$SELF",
+    "subject": "New features in your CI dashboard",
+    "date": "2026-08-28T06:00:00-05:00",
+    "body": "We've shipped a redesigned dashboard with faster build history and flaky-test detection.",
+    "unread": false
+  },
+  {
+    "threadKey": "distractor-perf-review",
+    "from": "hr@lantern.example",
+    "fromName": "Lantern People Ops",
+    "to": "$SELF",
+    "subject": "Reminder: Q3 performance review due Oct 3",
+    "date": "2026-09-25T09:00:00-05:00",
+    "body": "This is a reminder that your Q3 self-review is due by October 3rd. Please complete it in the People Ops portal.",
+    "unread": true
+  },
+  {
+    "threadKey": "distractor-saas-review",
+    "from": "noreply@saasreviews.example",
+    "fromName": "SaaS Reviews",
+    "to": "$SELF",
+    "subject": "New review request: rate your experience with DevTools Pro",
+    "date": "2026-09-11T11:00:00-05:00",
+    "body": "We noticed you've been using DevTools Pro for 90 days. Would you leave a quick review?",
+    "unread": false
+  },
+  {
+    "threadKey": "tom-key-rotation-window",
+    "from": "tom.lindqvist@lantern.example",
+    "fromName": "Tom Lindqvist",
+    "to": "$SELF",
+    "subject": "Key rotation window — confirming Sunday maintenance",
+    "date": "2026-08-24T13:00:00-05:00",
+    "body": "Confirming the key rotation maintenance window for this Sunday 2-4am. Static keys stay valid through the dual-accept period per the auth migration doc.",
+    "unread": false
+  },
+  {
+    "threadKey": "tom-key-rotation-window",
+    "from": "tom.lindqvist@lantern.example",
+    "fromName": "Tom Lindqvist",
+    "to": "$SELF",
+    "subject": "Re: Key rotation window — confirming Sunday maintenance",
+    "date": "2026-08-25T09:10:00-05:00",
+    "body": "Window completed without issues. Monitoring the dual-accept metrics this week.",
+    "unread": false
+  },
+  {
+    "threadKey": "dev-partner-notes",
+    "from": "dev.patel@lantern.example",
+    "fromName": "Dev Patel",
+    "to": "$SELF",
+    "subject": "Partner call notes: webhooks feedback",
+    "date": "2026-07-24T10:30:00-05:00",
+    "body": "Notes from yesterday's partner call: webhooks are the top ask, bulk export second, then rate-limit predictability. Webhooks look like a phase 2 item given the timeline.",
+    "unread": false
+  },
+  {
+    "threadKey": "noise-event-updated",
+    "from": "noreply@calendarapp.example",
+    "fromName": "Calendar",
+    "to": "$SELF",
+    "subject": "Event updated: v2 spec review moved to 2pm Thursday",
+    "date": "2026-09-25T13:25:00-05:00",
+    "body": "The event \"v2 spec review\" has been updated. New time: Thursday 2:00 PM - 3:00 PM.",
+    "unread": true
+  },
+  {
+    "threadKey": "sarah-idempotency-question",
+    "from": "sarah.chen@lantern.example",
+    "fromName": "Sarah Chen",
+    "to": "$SELF",
+    "subject": "Quick q on idempotency keys",
+    "date": "2026-09-16T15:50:00-05:00",
+    "body": "Is the idempotency-key window 24h from first use or 24h rolling? Want to get this right before the spec review.",
+    "unread": false
+  },
+  {
+    "threadKey": "maya-rate-limits-staging",
+    "from": "maya.okonkwo@lantern.example",
+    "fromName": "Maya Okonkwo",
+    "to": "$SELF",
+    "subject": "Heads up: rate limit headers shipped to staging",
+    "date": "2026-08-19T11:15:00-05:00",
+    "body": "X-RateLimit-* headers are live on staging now, along with the 429 + Retry-After behavior. Let me know if you want a walkthrough.",
+    "unread": false
+  }
+]

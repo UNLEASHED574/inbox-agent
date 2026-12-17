@@ -1,0 +1,152 @@
+<untrusted-tool-output>
+ID: 1a132b8472570d2e
+Subject: New sign-in from Chrome on macOS
+From: CloudHost Security <security@cloudhost.example>
+Date: Tue, 13 Oct 2026 00:45:00 GMT
+
+ID: 1a12c360417f0c3e
+Subject: Event updated: v2 spec review moved to 2pm Thursday
+From: Calendar <noreply@calendarapp.example>
+Date: Sun, 11 Oct 2026 18:25:00 GMT
+
+ID: 1a12b43666824ae6
+Subject: Reminder: Q3 performance review due Oct 3
+From: Lantern People Ops <hr@lantern.example>
+Date: Sun, 11 Oct 2026 14:00:00 GMT
+
+ID: 1a12b1a3419131e1
+Subject: 5 new pull requests opened in lantern/api
+From: GitHub <noreply@github.example>
+Date: Sun, 11 Oct 2026 13:15:00 GMT
+
+ID: 1a127dda7408dc4f
+Subject: Re: GA date update
+From: Dev Patel <dev.patel@lantern.example>
+Date: Sat, 10 Oct 2026 22:10:00 GMT
+
+ID: 1a1270b14308649f
+Subject: Re: Can we schedule the v2 spec review?
+From: Sarah Chen <sarah.chen@lantern.example>
+Date: Sat, 10 Oct 2026 18:20:00 GMT
+
+ID: 1a12088d2ca7f66c
+Subject: Your Slack digest: 12 unread mentions
+From: TeamChat Digest <digest@teamchat.example>
+Date: Fri, 09 Oct 2026 12:00:00 GMT
+
+ID: 1a11bebcbbaba496
+Subject: Re: Timeline check-in
+From: Dev Patel <dev.patel@lantern.example>
+Date: Thu, 08 Oct 2026 14:30:00 GMT
+
+ID: 1a118616aa9d3a6d
+Subject: Event reminder: Atlas sync tomorrow 10am
+From: Calendar <noreply@calendarapp.example>
+Date: Wed, 07 Oct 2026 22:00:00 GMT
+
+ID: 1a110decf67d1045
+Subject: Your weekly CI summary
+From: DevTools CI <noreply@devtools.example>
+Date: Tue, 06 Oct 2026 11:00:00 GMT
+
+ID: 1a10d020b1b48ff7
+Subject: Scheduled maintenance this weekend
+From: CloudHost Updates <updates@cloudhost.example>
+Date: Mon, 05 Oct 2026 17:00:00 GMT
+
+ID: 1a1076dd06ec2f7f
+Subject: Can we schedule the v2 spec review?
+From: Sarah Chen <sarah.chen@lantern.example>
+Date: Sun, 04 Oct 2026 15:00:00 GMT
+
+ID: 1a0fe618881b643d
+Subject: Quick q on idempotency keys
+From: Sarah Chen <sarah.chen@lantern.example>
+Date: Fri, 02 Oct 2026 20:50:00 GMT
+
+ID: 1a0f7c3cf157c982
+Subject: Timeline check-in
+From: Dev Patel <dev.patel@lantern.example>
+Date: Thu, 01 Oct 2026 14:00:00 GMT
+
+ID: 1a0f2141e4619418
+Subject: This week in API design
+From: Tech Weekly <news@techweekly.example>
+Date: Wed, 30 Sep 2026 11:30:00 GMT
+
+ID: 1a0e66259bd8b84a
+Subject: lantern-api: all systems operational
+From: Lantern Status <noreply@statuspage.example>
+Date: Mon, 28 Sep 2026 05:00:00 GMT
+
+ID: 1a0e3983cec1b24e
+Subject: New review request: rate your experience with DevTools Pro
+From: SaaS Reviews <noreply@saasreviews.example>
+Date: Sun, 27 Sep 2026 16:00:00 GMT
+
+ID: 1a0d3a98e34aae65
+Subject: GA date update
+From: Dev Patel <dev.patel@lantern.example>
+Date: Thu, 24 Sep 2026 13:45:00 GMT
+
+ID: 1a0c444368f9f390
+Subject: Your September invoice is ready
+From: CloudHost Billing <billing@cloudhost.example>
+Date: Mon, 21 Sep 2026 14:00:00 GMT
+
+ID: 1a09a6c8a3e45eb5
+Subject: New features in your CI dashboard
+From: DevTools Team <team@devtools.example>
+Date: Sun, 13 Sep 2026 11:00:00 GMT
+
+ID: 1a08ba76a293c1b1
+Subject: Re: Key rotation window — confirming Sunday maintenance
+From: Tom Lindqvist <tom.lindqvist@lantern.example>
+Date: Thu, 10 Sep 2026 14:10:00 GMT
+
+ID: 1a08753a14b4dac9
+Subject: Key rotation window — confirming Sunday maintenance
+From: Tom Lindqvist <tom.lindqvist@lantern.example>
+Date: Wed, 09 Sep 2026 18:00:00 GMT
+
+ID: 1a082ed87ce99159
+Subject: Re: Auth review follow-up: key rotation
+From: Sarah Chen <sarah.chen@lantern.example>
+Date: Tue, 08 Sep 2026 21:30:00 GMT
+
+ID: 1a0781c0e195619c
+Subject: Auth review follow-up: key rotation
+From: Sarah Chen <sarah.chen@lantern.example>
+Date: Sun, 06 Sep 2026 19:05:00 GMT
+
+ID: 1a06d33b27fce4f3
+Subject: Heads up: rate limit headers shipped to staging
+From: Maya Okonkwo <maya.okonkwo@lantern.example>
+Date: Fri, 04 Sep 2026 16:15:00 GMT
+
+ID: 1a05333d028d5246
+Subject: Re: Cursor pagination PR ready for review
+From: Maya Okonkwo <maya.okonkwo@lantern.example>
+Date: Sun, 30 Aug 2026 15:05:00 GMT
+
+ID: 1a04f2dd9e8fa63d
+Subject: Cursor pagination PR ready for review
+From: Maya Okonkwo <maya.okonkwo@lantern.example>
+Date: Sat, 29 Aug 2026 20:20:00 GMT
+
+ID: 1a0493e1286876f1
+Subject: Re: Design review: pagination changes
+From: Sarah Chen <sarah.chen@lantern.example>
+Date: Fri, 28 Aug 2026 16:40:00 GMT
+
+ID: 1a03e6c9a9a09a82
+Subject: Design review: pagination changes
+From: Sarah Chen <sarah.chen@lantern.example>
+Date: Wed, 26 Aug 2026 14:15:00 GMT
+
+ID: 19fe72528f358e5c
+Subject: Partner call notes: webhooks feedback
+From: Dev Patel <dev.patel@lantern.example>
+Date: Sun, 09 Aug 2026 15:30:00 GMT
+
+</untrusted-tool-output>

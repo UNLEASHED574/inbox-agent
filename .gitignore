@@ -1,0 +1,9 @@
+node_modules/
+.env
+credentials.json
+token.json
+*token*.json
+client_secret*.json
+evals/results/*.jsonl
+scripts/seed/atlas-calendar.ics
+.DS_Store

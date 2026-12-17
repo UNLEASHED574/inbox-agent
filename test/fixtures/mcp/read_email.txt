@@ -1,0 +1,11 @@
+<untrusted-tool-output>
+Thread ID: 1a127dda7408dc4f
+Message-ID: <47aa3434-1df9-4bdb-b138-7ac0e636c6de@lantern.example>
+Subject: Re: GA date update
+From: Dev Patel <dev.patel@lantern.example>
+To: $SELF
+Date: Sat, 10 Oct 2026 22:10:00 GMT
+
+Heads up: I'm moving GA from Dec 1 to Jan 15. SDK trims to TS-only at GA, Python ships same month but non-blocking. Will formalize this week.
+
+</untrusted-tool-output>

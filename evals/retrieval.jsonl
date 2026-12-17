@@ -1,0 +1,30 @@
+{"question": "What did I decide about the API redesign?", "expected_sources": ["2026-07-14-decision-versioning.md", "2026-08-06-decision-auth-oauth2.md", "2026-08-11-decision-pagination-cursor.md"]}
+{"question": "How are we paginating the v2 API?", "expected_sources": ["2026-08-11-decision-pagination-cursor.md"]}
+{"question": "Why did we move off offset pagination?", "expected_sources": ["2026-08-11-decision-pagination-cursor.md", "2026-06-23-design-review-pagination.md"]}
+{"question": "What's the auth story for v2?", "expected_sources": ["2026-08-06-decision-auth-oauth2.md", "2026-08-13-design-auth-migration.md"]}
+{"question": "How long do API keys keep working?", "expected_sources": ["2026-08-06-decision-auth-oauth2.md"]}
+{"question": "What are the rate limits?", "expected_sources": ["2026-08-18-decision-rate-limits.md"]}
+{"question": "Did we decide to use GraphQL?", "expected_sources": ["2026-06-16-rfc-graphql-rejected.md"]}
+{"question": "Are webhooks in GA?", "expected_sources": ["2026-07-28-decision-webhooks-deferred.md"]}
+{"question": "What did Sarah push back on?", "expected_sources": ["2026-09-15-design-review-sarah-feedback.md", "2026-07-14-decision-versioning.md"]}
+{"question": "When does v1 get sunset?", "expected_sources": ["2026-08-25-decision-deprecation-policy.md"]}
+{"question": "When is GA?", "expected_sources": ["2026-09-24-one-on-one-dev-priorities.md"]}
+{"question": "What error format do we return?", "expected_sources": ["2026-07-07-decision-error-format.md"]}
+{"question": "How does Meridian's API handle pagination?", "expected_sources": ["2026-09-10-notes-meridian-api-integration.md"]}
+{"question": "What did we decide about SSO?", "expected_sources": []}
+{"question": "What's the capital of France?", "expected_sources": []}
+{"question": "What was the original GA target for Atlas, before it slipped?", "expected_sources": ["2026-06-02-kickoff-api-redesign.md"]}
+{"question": "What resources are in scope for phase 1 of Atlas?", "expected_sources": ["2026-06-02-kickoff-api-redesign.md"]}
+{"question": "What conventions does the v2 spec use for field names and ids?", "expected_sources": ["2026-07-21-design-api-v2-spec.md"]}
+{"question": "What did partners ask for in the feedback session?", "expected_sources": ["2026-07-23-meeting-partner-feedback.md"]}
+{"question": "What security issues did Tom find with the old API keys?", "expected_sources": ["2026-08-04-security-review-auth.md"]}
+{"question": "Which languages get an official generated SDK?", "expected_sources": ["2026-09-01-decision-sdk-scope.md"]}
+{"question": "What's the plan for migrating traffic from v1 to v2?", "expected_sources": ["2026-09-08-meeting-migration-plan.md"]}
+{"question": "What's shipped so far toward Atlas GA?", "expected_sources": ["2026-09-22-status-atlas-ga-readiness.md"]}
+{"question": "How does the internal job queue handle rate limiting?", "expected_sources": ["2026-08-20-ops-job-queue-rate-limiting.md"]}
+{"question": "What did the phase 1 retro conclude?", "expected_sources": ["2026-08-27-retro-phase-1.md"]}
+{"question": "What's the idempotency policy for write endpoints?", "expected_sources": ["2026-09-15-design-review-sarah-feedback.md"]}
+{"question": "What's the access token lifetime for the new auth system?", "expected_sources": ["2026-08-13-design-auth-migration.md"]}
+{"question": "What happens to v1 endpoints after the sunset date?", "expected_sources": ["2026-08-25-decision-deprecation-policy.md"]}
+{"question": "Summarize the rate limiting and deprecation policy for v2.", "expected_sources": ["2026-08-18-decision-rate-limits.md", "2026-08-25-decision-deprecation-policy.md"]}
+{"question": "What's our disaster recovery plan?", "expected_sources": []}
